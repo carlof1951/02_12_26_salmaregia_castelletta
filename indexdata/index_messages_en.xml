@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+
+  <data name="en_project_title"><![CDATA[Canfaito_05_11_26]]></data>
+
+
+
+  <data name="en_pano250_title"><![CDATA[IMG_20261202_120124_00_001_pano_mod]]></data>
+
+
+  <data name="en_pano251_title"><![CDATA[IMG_20261202_120314_00_002_pano_mod]]></data>
+
+
+  <data name="en_pano252_title"><![CDATA[IMG_20261202_120624_00_003_pano_mod]]></data>
+
+
+  <data name="en_pano253_title"><![CDATA[IMG_20261202_124509_00_004_pano_mod]]></data>
+
+
+  <data name="en_pano254_title"><![CDATA[IMG_20261202_124618_00_005_pano_mod]]></data>
+
+
+  <data name="en_pano255_title"><![CDATA[IMG_20261202_135802_00_007_pano_mod]]></data>
+
+
+  <data name="en_pano256_title"><![CDATA[IMG_20261202_154536_00_008_pano_mod]]></data>
+
+
+  <data name="en_pano257_title"><![CDATA[IMG_20261202_154600_00_009_pano_mod]]></data>
+
+
+  <data name="en_pano258_title"><![CDATA[IMG_20261202_155054_00_010_pano_mod]]></data>
+
+
+  <data name="en_pano259_title"><![CDATA[IMG_20261202_155503_00_011_pano_mod]]></data>
+
+
+  <data name="en_pano260_title"><![CDATA[IMG_20261202_160405_00_012_pano_mod]]></data>
+
+
+	<data name="en_spotmap272_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap273_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap274_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap275_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap276_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap277_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap278_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap279_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap280_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap281_tooltip"><![CDATA[]]></data>
+	<data name="en_spotmap282_tooltip"><![CDATA[]]></data>
+
+
+
+
+  <data name="en_prevnexttheme2prevSceneTip"><![CDATA[Previous Scene]]></data>
+  <data name="en_prevnexttheme2nextSceneTip"><![CDATA[Next Scene]]></data>
+  <data name="en_projectionMenumenutitlelabel"><![CDATA[Proiezioni]]></data>
+  <data name="en_projectionMenunormallabel"><![CDATA[Normal View]]></data>
+  <data name="en_projectionMenufisheyelabel"><![CDATA[Fisheye View]]></data>
+  <data name="en_projectionMenuarchitecturallabel"><![CDATA[Architectural View]]></data>
+  <data name="en_projectionMenustereographiclabel"><![CDATA[Stereographic View]]></data>
+  <data name="en_projectionMenupanninilabel"><![CDATA[Pannini View]]></data>
+  <data name="en_projectionMenulittleplanetlabel"><![CDATA[Little Planet View]]></data>
+  <data name="en_projectionMenufisheyeballlabel"><![CDATA[Fisheye Ball View]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>

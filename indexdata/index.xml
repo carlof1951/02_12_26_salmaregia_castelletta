@@ -1,0 +1,1044 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano version="1.18"
+        onstart="startup"
+        logkey="false"
+        bgcolor="#ffffff"
+        projectfloorplanurl=""
+        projecttitleid="project_title"
+        projectdescriptionid="">
+
+
+  <security cors="">
+  </security>
+
+  <krpano tour_firststartactiondone="false" tour_firstlittleplanet="true"/>
+  <events name="startbehavioursevents" onxmlcomplete="startbehavioursxmlcompleteaction();" onloadcomplete="startLittlePlanetIntroEffect();" keep="true"/>
+
+  <include url="%FIRSTXML%/index_skin.xml"/>
+  <include url="%FIRSTXML%/index_core.xml"/>
+  <include url="%FIRSTXML%/index_messages_en.xml"/>
+
+  <action name="startup">
+
+    preloadSounds();
+    if (skipintro !== null, skipintroaction(); );
+    if (s !== null, if (startscene === null, set(startscene, get(s));); );
+    if (startscene === null,
+      set(startscene, pano250);
+    );
+    mainloadscene(get(startscene));
+    if (h !== null,
+      if (v !== null,
+        if (f !== null,
+          lookat(get(h), get(v), get(f));
+         ,
+          lookat(get(h), get(v));
+        );
+      );
+    );
+  </action>
+
+
+
+
+  
+  
+
+
+<scene name="pano250"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_120124__250/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano250_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-33.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="-17.000000" v="-33.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="-17.000000"
+          vlookat="-33.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_120124__250/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_120124__250/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_120124__250/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_120124__250/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_120124__250/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_120124__250/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_120124__250/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_120124__250/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_120124__250/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_120124__250/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_120124__250/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_120124__250/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_120124__250/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_120124__250/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_120124__250/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_120124__250/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_120124__250/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_120124__250/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_120124__250/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_120124__250/mobile/0.jpg"/>
+        <right url="img_20261202_120124__250/mobile/1.jpg"/>
+        <back  url="img_20261202_120124__250/mobile/2.jpg"/>
+        <left  url="img_20261202_120124__250/mobile/3.jpg"/>
+        <up    url="img_20261202_120124__250/mobile/4.jpg"/>
+        <down  url="img_20261202_120124__250/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano251"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_120314__251/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano251_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-20.000000" tofov="70.000000" waittime="5" speed="4"/>
+
+    <panoview h="-2.000000" v="-20.000000" fov="70.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="70.000000"
+          hlookat="-2.000000"
+          vlookat="-20.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_120314__251/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_120314__251/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_120314__251/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_120314__251/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_120314__251/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_120314__251/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_120314__251/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_120314__251/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_120314__251/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_120314__251/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_120314__251/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_120314__251/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_120314__251/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_120314__251/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_120314__251/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_120314__251/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_120314__251/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_120314__251/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_120314__251/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_120314__251/mobile/0.jpg"/>
+        <right url="img_20261202_120314__251/mobile/1.jpg"/>
+        <back  url="img_20261202_120314__251/mobile/2.jpg"/>
+        <left  url="img_20261202_120314__251/mobile/3.jpg"/>
+        <up    url="img_20261202_120314__251/mobile/4.jpg"/>
+        <down  url="img_20261202_120314__251/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano252"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_120624__252/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano252_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-34.000000" tofov="75.000000" waittime="5" speed="4"/>
+
+    <panoview h="18.000000" v="-34.000000" fov="75.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="75.000000"
+          hlookat="18.000000"
+          vlookat="-34.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_120624__252/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_120624__252/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_120624__252/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_120624__252/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_120624__252/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_120624__252/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_120624__252/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_120624__252/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_120624__252/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_120624__252/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_120624__252/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_120624__252/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_120624__252/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_120624__252/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_120624__252/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_120624__252/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_120624__252/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_120624__252/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_120624__252/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_120624__252/mobile/0.jpg"/>
+        <right url="img_20261202_120624__252/mobile/1.jpg"/>
+        <back  url="img_20261202_120624__252/mobile/2.jpg"/>
+        <left  url="img_20261202_120624__252/mobile/3.jpg"/>
+        <up    url="img_20261202_120624__252/mobile/4.jpg"/>
+        <down  url="img_20261202_120624__252/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano253"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_124509__253/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano253_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-30.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="-21.000000" v="-30.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="-21.000000"
+          vlookat="-30.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_124509__253/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_124509__253/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_124509__253/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_124509__253/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_124509__253/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_124509__253/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_124509__253/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_124509__253/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_124509__253/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_124509__253/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_124509__253/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_124509__253/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_124509__253/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_124509__253/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_124509__253/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_124509__253/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_124509__253/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_124509__253/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_124509__253/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_124509__253/mobile/0.jpg"/>
+        <right url="img_20261202_124509__253/mobile/1.jpg"/>
+        <back  url="img_20261202_124509__253/mobile/2.jpg"/>
+        <left  url="img_20261202_124509__253/mobile/3.jpg"/>
+        <up    url="img_20261202_124509__253/mobile/4.jpg"/>
+        <down  url="img_20261202_124509__253/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano254"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_124618__254/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano254_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-14.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="-40.000000" v="-14.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="-40.000000"
+          vlookat="-14.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_124618__254/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_124618__254/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_124618__254/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_124618__254/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_124618__254/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_124618__254/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_124618__254/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_124618__254/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_124618__254/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_124618__254/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_124618__254/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_124618__254/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_124618__254/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_124618__254/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_124618__254/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_124618__254/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_124618__254/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_124618__254/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_124618__254/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_124618__254/mobile/0.jpg"/>
+        <right url="img_20261202_124618__254/mobile/1.jpg"/>
+        <back  url="img_20261202_124618__254/mobile/2.jpg"/>
+        <left  url="img_20261202_124618__254/mobile/3.jpg"/>
+        <up    url="img_20261202_124618__254/mobile/4.jpg"/>
+        <down  url="img_20261202_124618__254/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano255"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_135802__255/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano255_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="5.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="147.000000" v="5.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="147.000000"
+          vlookat="5.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_135802__255/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_135802__255/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_135802__255/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_135802__255/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_135802__255/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_135802__255/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_135802__255/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_135802__255/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_135802__255/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_135802__255/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_135802__255/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_135802__255/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_135802__255/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_135802__255/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_135802__255/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_135802__255/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_135802__255/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_135802__255/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_135802__255/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_135802__255/mobile/0.jpg"/>
+        <right url="img_20261202_135802__255/mobile/1.jpg"/>
+        <back  url="img_20261202_135802__255/mobile/2.jpg"/>
+        <left  url="img_20261202_135802__255/mobile/3.jpg"/>
+        <up    url="img_20261202_135802__255/mobile/4.jpg"/>
+        <down  url="img_20261202_135802__255/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano256"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_154536__256/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano256_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-1.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="-20.000000" v="-1.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="-20.000000"
+          vlookat="-1.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_154536__256/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_154536__256/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_154536__256/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_154536__256/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_154536__256/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_154536__256/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_154536__256/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_154536__256/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_154536__256/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_154536__256/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_154536__256/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_154536__256/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_154536__256/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_154536__256/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_154536__256/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_154536__256/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_154536__256/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_154536__256/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_154536__256/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_154536__256/mobile/0.jpg"/>
+        <right url="img_20261202_154536__256/mobile/1.jpg"/>
+        <back  url="img_20261202_154536__256/mobile/2.jpg"/>
+        <left  url="img_20261202_154536__256/mobile/3.jpg"/>
+        <up    url="img_20261202_154536__256/mobile/4.jpg"/>
+        <down  url="img_20261202_154536__256/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano257"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_154600__257/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano257_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="5.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="-11.000000" v="5.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="2.25"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="-11.000000"
+          vlookat="5.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_154600__257/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_154600__257/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_154600__257/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_154600__257/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_154600__257/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_154600__257/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_154600__257/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_154600__257/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_154600__257/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_154600__257/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_154600__257/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_154600__257/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_154600__257/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_154600__257/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_154600__257/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_154600__257/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_154600__257/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_154600__257/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_154600__257/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_154600__257/mobile/0.jpg"/>
+        <right url="img_20261202_154600__257/mobile/1.jpg"/>
+        <back  url="img_20261202_154600__257/mobile/2.jpg"/>
+        <left  url="img_20261202_154600__257/mobile/3.jpg"/>
+        <up    url="img_20261202_154600__257/mobile/4.jpg"/>
+        <down  url="img_20261202_154600__257/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano258"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_155054__258/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano258_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-17.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="14.000000" v="-17.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="14.000000"
+          vlookat="-17.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_155054__258/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_155054__258/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_155054__258/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_155054__258/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_155054__258/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_155054__258/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_155054__258/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_155054__258/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_155054__258/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_155054__258/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_155054__258/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_155054__258/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_155054__258/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_155054__258/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_155054__258/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_155054__258/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_155054__258/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_155054__258/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_155054__258/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_155054__258/mobile/0.jpg"/>
+        <right url="img_20261202_155054__258/mobile/1.jpg"/>
+        <back  url="img_20261202_155054__258/mobile/2.jpg"/>
+        <left  url="img_20261202_155054__258/mobile/3.jpg"/>
+        <up    url="img_20261202_155054__258/mobile/4.jpg"/>
+        <down  url="img_20261202_155054__258/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano259"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_155503__259/thumbnail.jpg"
+       backgroundsound=""
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano259_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-24.000000" tofov="90.000000" waittime="5" speed="4"/>
+
+    <panoview h="-21.000000" v="-24.000000" fov="90.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="90.000000"
+          hlookat="-21.000000"
+          vlookat="-24.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_155503__259/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_155503__259/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_155503__259/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_155503__259/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_155503__259/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_155503__259/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_155503__259/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_155503__259/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_155503__259/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_155503__259/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_155503__259/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_155503__259/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_155503__259/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_155503__259/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_155503__259/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_155503__259/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_155503__259/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_155503__259/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_155503__259/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_155503__259/mobile/0.jpg"/>
+        <right url="img_20261202_155503__259/mobile/1.jpg"/>
+        <back  url="img_20261202_155503__259/mobile/2.jpg"/>
+        <left  url="img_20261202_155503__259/mobile/3.jpg"/>
+        <up    url="img_20261202_155503__259/mobile/4.jpg"/>
+        <down  url="img_20261202_155503__259/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+  
+  
+
+
+<scene name="pano260"
+       latitude="0"
+       longitude="0"
+       heading="0"
+       thumburl="%FIRSTXML%/img_20261202_160405__260/thumbnail.jpg"
+       backgroundsound="chitarra_emotiva.mp3"
+       backgroundsoundloops="0"
+       haslocalsounds="false"
+       titleid="pano260_title"
+       descriptionid=""
+       multires="true"
+       planar="false"
+       full360="true"
+       seen="false">
+
+
+    <autorotate horizon="-20.000000" tofov="62.000000" waittime="5" speed="4"/>
+
+    <panoview h="2.000000" v="-20.000000" fov="62.000000" hmin="-180" hmax="180" vmin="-90" vmax="90" fovmax="128.571428571429" />
+
+    <view fisheye="0"
+          limitview="range"
+          hlookatmin="-180"
+          hlookatmax="180"
+          vlookatmin="-90"
+          vlookatmax="90"
+          maxpixelzoom=""
+          fovmin="22.5"
+          fovmax="128.571428571429"
+          fov="62.000000"
+          hlookat="2.000000"
+          vlookat="-20.000000"/>
+
+    <preview url="%FIRSTXML%/img_20261202_160405__260/preview.jpg" type="CUBESTRIP" striporder="FRBLUD"/>
+
+    <image type="CUBE" multires="true" baseindex="0" tilesize="512" devices="!androidstock|webgl">
+      <level tiledimagewidth="3184" tiledimageheight="3184">
+          <front url="img_20261202_160405__260/0/2/%v_%u.jpg"/>
+          <right url="img_20261202_160405__260/1/2/%v_%u.jpg"/>
+          <back  url="img_20261202_160405__260/2/2/%v_%u.jpg"/>
+          <left  url="img_20261202_160405__260/3/2/%v_%u.jpg"/>
+          <up    url="img_20261202_160405__260/4/2/%v_%u.jpg"/>
+          <down  url="img_20261202_160405__260/5/2/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="1592" tiledimageheight="1592">
+          <front url="img_20261202_160405__260/0/1/%v_%u.jpg"/>
+          <right url="img_20261202_160405__260/1/1/%v_%u.jpg"/>
+          <back  url="img_20261202_160405__260/2/1/%v_%u.jpg"/>
+          <left  url="img_20261202_160405__260/3/1/%v_%u.jpg"/>
+          <up    url="img_20261202_160405__260/4/1/%v_%u.jpg"/>
+          <down  url="img_20261202_160405__260/5/1/%v_%u.jpg"/>
+      </level>
+      <level tiledimagewidth="796" tiledimageheight="796">
+          <front url="img_20261202_160405__260/0/0/%v_%u.jpg"/>
+          <right url="img_20261202_160405__260/1/0/%v_%u.jpg"/>
+          <back  url="img_20261202_160405__260/2/0/%v_%u.jpg"/>
+          <left  url="img_20261202_160405__260/3/0/%v_%u.jpg"/>
+          <up    url="img_20261202_160405__260/4/0/%v_%u.jpg"/>
+          <down  url="img_20261202_160405__260/5/0/%v_%u.jpg"/>
+      </level>
+    </image>
+      <image type="CUBE" devices="androidstock+!webgl">
+        <front url="img_20261202_160405__260/mobile/0.jpg"/>
+        <right url="img_20261202_160405__260/mobile/1.jpg"/>
+        <back  url="img_20261202_160405__260/mobile/2.jpg"/>
+        <left  url="img_20261202_160405__260/mobile/3.jpg"/>
+        <up    url="img_20261202_160405__260/mobile/4.jpg"/>
+        <down  url="img_20261202_160405__260/mobile/5.jpg"/>
+      </image>
+
+
+
+
+  <action name="setzorder2onstandardspots">
+    if (device.html5,
+      ifnot (device.desktop,
+
+
+      );
+    );
+  </action>
+
+
+</scene>
+
+
+
+
+  <events name="eventKrpanoLoadedEvts" onxmlcomplete="eventKrpanoLoadedAction();" keep="true" />
+  <action name="eventKrpanoLoadedAction">
+    
+    set(events[eventKrpanoLoadedEvts].name, null);
+    js(eventKrpanoLoaded());
+  </action>
+
+</krpano>
+
